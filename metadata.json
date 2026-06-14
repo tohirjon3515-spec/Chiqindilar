@@ -1,0 +1,6 @@
+{
+  "name": "Chiqindilarni Saralash Musobaqasi",
+  "description": "Ekologik bilimlar va chiqindilarni to'g'ri saralash bo'yicha interaktiv o'yin va musobaqa platforms.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
